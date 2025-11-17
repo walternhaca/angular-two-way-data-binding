@@ -2,6 +2,14 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
 
+## About this project
+
+This project demonstrates how to use two-way data binding in Angular with the `[(ngModel)]` directive. It shows practical examples of binding inputs both ways, highlighting the difference between one-way and two-way data binding.
+
+## Importing FormsModule
+
+To use two-way data binding with `[(ngModel)]`, you need to import the `FormsModule` from `@angular/forms`.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
