@@ -6,5 +6,17 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'angular-two-way-data-binding';
+  title = 'Simple Form';
+  firstName: string = '';
+  lastName: string = '';
+  street: string = '';
+
+  handleInputValue(event: string){
+    this.firstName = event;
+  }
+
+  handleInputChange(event: string){
+    console.log(event);
+    //....
+  }
 }
